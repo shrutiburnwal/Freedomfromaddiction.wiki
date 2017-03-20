@@ -1,0 +1,1 @@
+![stopit](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwjwraDuquTSAhWJWrwKHayRCa4QjRwIBw&url=https%3A%2F%2Fdribbble.com%2Fshots%2F849482-Hand-Icon-animated&psig=AFQjCNFDi9ZEz-UZ8tuvq_HZnNVrY8GRSQ&ust=1490073598330279)Welcome to the Freedomfromaddiction wiki!
